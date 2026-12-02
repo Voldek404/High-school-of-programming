@@ -60,11 +60,7 @@ class SpecialTransformer(Transformer):
         return "Особый трансформатор"
 ```
 
-Проверка:
 
-```bash
-mypy task_13_open_closed.py
-```
 
 ## Вывод
 
